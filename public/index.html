@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Record Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Student Record Management</h1>
+        <p class="subtitle">Manage your student records easily</p>
+
+        <div class="form-box">
+
+            <h2 id="formTitle">Add Student</h2>
+
+            <form id="studentForm">
+
+                <input type="text" id="name"
+                    placeholder="Enter student name" required>
+
+                <input type="number" id="age"
+                    placeholder="Enter age" min="1" required>
+
+                <input type="text" id="course"
+                    placeholder="Enter course" required>
+
+                <button type="submit" id="submitBtn">
+                    Add Student
+                </button>
+
+                <button type="button" id="cancelBtn"
+                    class="cancel" hidden>
+                    Cancel Edit
+                </button>
+
+            </form>
+
+            <p id="message"></p>
+
+        </div>
+
+        <div class="table-box">
+
+            <h2>Student Records</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Sl.No</th>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Course</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentTable">
+                    <tr>
+                        <td colspan="5">Loading records...</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
